@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Accountant for Medical Supply &amp; DME Companies | Real Deal Accounting</title>
+<meta name="description" content="DME accounting, tax and fractional CFO work for medical supply companies: capped rental depreciation, AR aging by payer, inventory and COGS, Florida sales tax exemptions, and bankers who finance DME acquisitions." />
+<link rel="canonical" href="https://medicalsupplies.realdealaccounting.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Real Deal Accounting" />
+<meta property="og:title" content="Accountant for Medical Supply &amp; DME Companies | Real Deal Accounting" />
+<meta property="og:description" content="DME accounting, tax and fractional CFO work for medical supply companies: capped rental depreciation, AR aging by payer, inventory and COGS, Florida sales tax exemptions, and bankers who finance DME acquisitions." />
+<meta property="og:url" content="https://medicalsupplies.realdealaccounting.com/" />
+<meta property="og:image" content="https://realdealaccounting.com/philosophy-photo.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Accountant for Medical Supply &amp; DME Companies | Real Deal Accounting" />
+<meta name="twitter:description" content="DME accounting, tax and fractional CFO work for medical supply companies: capped rentals, payer AR, inventory, sales tax and acquisition financing." />
+<meta name="twitter:image" content="https://realdealaccounting.com/philosophy-photo.jpg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<meta name="theme-color" content="#01143A" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/rda.css" />
+
+<!-- Page-specific additions. Everything else comes from the shared RDA design system. -->
+<style>
+  /* this page carries more nav links than the main site, so protect the brand lockup from flex-shrink */
+  .nav-brand{ flex:0 0 auto; }
+  .nav-logo img, .nav-seal, .nav-seal svg{ flex:none; }
+  .nav-links{ min-width:0; }
+
+  /* this page's CTA labels are longer than the main site's, so let them wrap instead of
+     forcing the hero grid column wider than the phone */
+  .hero-grid > *{ min-width:0; }
+  .hero-grid{ grid-template-columns:1.1fr .9fr; }
+
+  /* ---------- hero action card ----------
+     The right column used to be a tall panel holding nothing but an oversized logo.
+     The logo is already in the nav, so the column now does real work: it holds the
+     primary conversion path. The mark stays, small, as the lockup on the card. */
+  .hero-action{
+    position:relative; border-radius:22px; overflow:hidden; padding:42px 38px 34px;
+    background:linear-gradient(160deg, #0A2150 0%, #1c356f 48%, #2F5DA8 100%);
+    box-shadow:0 30px 70px rgba(15,52,120,.34);
+  }
+  .hero-action::before{ content:""; position:absolute; inset:0;
+    background:radial-gradient(ellipse at 50% 0%, rgba(138,182,242,.34), transparent 64%); }
+  .hero-action > *{ position:relative; }
+  .ha-brand{ display:flex; align-items:center; gap:14px; padding-bottom:20px; margin-bottom:24px;
+    border-bottom:1px solid rgba(138,182,242,.26); }
+  .ha-brand img{ width:44px; height:auto; flex:none; }
+  .ha-brand span{ font-size:10.5px; font-weight:700; letter-spacing:.19em; text-transform:uppercase;
+    color:rgba(138,182,242,.92); line-height:1.6; }
+  .ha-title{ font-family:var(--display); font-weight:600; letter-spacing:-.01em;
+    font-size:clamp(25px,2.3vw,31px); line-height:1.18; color:#fff; }
+  .ha-sub{ font-size:15px; line-height:1.65; color:rgba(226,233,244,.80); margin:13px 0 26px; }
+  .ha-cta{ display:grid; gap:12px; }
+  .ha-cta .btn{ width:100%; justify-content:center; white-space:normal; text-align:center; line-height:1.35; }
+  /* the label wraps to two lines at this column width, which leaves the arrow stranded
+     beside the text block — drop it here and keep it on the single-line CTAs elsewhere */
+  .ha-cta .btn .arw{ display:none; }
+  .ha-note{ margin-top:18px; font-size:12.5px; color:rgba(226,233,244,.62); text-align:center; }
+
+  /* money green — the page's one accent, reserved for the primary action */
+  .btn-money{ background:#0C7F4B; box-shadow:0 8px 22px rgba(8,74,43,.38); }
+  .btn-money:hover{ background:#0A6B3F; box-shadow:0 16px 34px rgba(8,74,43,.46); }
+  .ha-cta .btn-ghost{ color:#fff; background:transparent; border-color:rgba(138,182,242,.45); }
+  .ha-cta .btn-ghost:hover{ color:#fff; background:rgba(255,255,255,.08);
+    border-color:rgba(138,182,242,.85); box-shadow:none; }
+
+  @media (max-width:980px){
+    .hero-grid{ grid-template-columns:1fr; }
+  }
+  @media (max-width:620px){
+    .hero-action{ padding:32px 22px 28px; }
+    .ha-cta .btn .arw{ display:none; }
+    .cta-inner .btn{ white-space:normal; }
+  }
+
+  /* checklists */
+  .chk{ list-style:none; margin:0; padding:0; display:grid; gap:13px; }
+  .chk li{ position:relative; padding-left:30px; font-size:15.5px; line-height:1.6; color:var(--body); }
+  .chk li::before{
+    content:""; position:absolute; left:0; top:.5em; width:14px; height:8px;
+    border-left:2px solid var(--blue); border-bottom:2px solid var(--blue);
+    transform:rotate(-45deg) translateY(-2px);
+  }
+  .chk li strong{ color:var(--ink); font-weight:700; }
+  .panel{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:34px 32px; }
+  .panel h3{ font-size:21px; margin-bottom:8px; }
+  .panel .pk{ font-size:11.5px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:var(--blue); margin-bottom:14px; display:block; }
+  .panel p.pintro{ font-size:15.5px; color:var(--muted); line-height:1.65; margin-bottom:22px; }
+
+  /* FAQ */
+  .faq{ max-width:860px; }
+  .faq details{ border-top:1px solid var(--line); padding:0; }
+  .faq details:last-of-type{ border-bottom:1px solid var(--line); }
+  .faq summary{
+    cursor:pointer; list-style:none; padding:26px 44px 26px 0; position:relative;
+    font-family:var(--display); font-size:21px; font-weight:600; color:var(--ink); line-height:1.3;
+  }
+  .faq summary::-webkit-details-marker{ display:none; }
+  .faq summary::after{
+    content:"+"; position:absolute; right:6px; top:24px; font-family:var(--sans); font-size:24px;
+    font-weight:400; color:var(--blue); line-height:1; transition:transform .25s;
+  }
+  .faq details[open] summary::after{ transform:rotate(45deg); }
+  .faq summary:hover{ color:var(--blue); }
+  .faq .ans{ padding:0 10px 28px 0; font-size:16px; line-height:1.72; color:var(--muted); max-width:70ch; }
+  .faq .ans p + p{ margin-top:14px; }
+  .faq .ans strong{ color:var(--ink); }
+
+  /* small print */
+  .fineprint{ margin-top:34px; font-size:13px; line-height:1.65; color:var(--muted); max-width:78ch; }
+
+  /* segment rows */
+  .seg h3{ font-size:19px; margin-bottom:8px; }
+  .seg .tag{ font-size:11px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:var(--blue); display:block; margin-bottom:12px; }
+  .seg p{ font-size:15px; color:var(--muted); line-height:1.6; }
+
+  /* dark pull-quote variant for the depreciation thesis */
+  .thesis{ background:var(--navy); background-image:radial-gradient(ellipse at 50% 120%, rgba(138,182,242,.16), transparent 62%); color:#fff; padding:86px 0; }
+  .thesis .wrap{ max-width:1000px; text-align:center; }
+  .thesis .tk{ font-size:11.5px; font-weight:800; letter-spacing:.26em; text-transform:uppercase; color:var(--periwinkle); margin-bottom:26px; }
+  .thesis h2{ color:#fff; font-size:clamp(28px,3.6vw,44px); line-height:1.22; text-wrap:balance; }
+  .thesis h2 em{ font-style:italic; color:var(--periwinkle); }
+  .thesis p{ margin:26px auto 0; max-width:62ch; font-size:17.5px; line-height:1.7; color:rgba(226,233,244,.8); }
+
+  @media (max-width:860px){
+    .thesis{ padding:62px 0; }
+    .faq summary{ font-size:19px; padding-right:38px; }
+    .panel{ padding:28px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================== NAV ============================== -->
+<header class="nav">
+  <div class="wrap nav-row">
+    <div class="nav-brand">
+      <a class="nav-logo" href="https://realdealaccounting.com/" aria-label="Real Deal Accounting, home"><img src="logo-mark-ibm.png" alt="Real Deal Accounting" /></a>
+      <span class="nav-seal" role="img" aria-label="35 years in business">
+        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="56" fill="#ffffff" stroke="#0F1E3D" stroke-width="1.2"/>
+          <circle cx="60" cy="60" r="50" fill="none" stroke="#0F1E3D" stroke-width="0.6" stroke-opacity="0.45"/>
+          <text x="60" y="56" font-family="Newsreader, Georgia, serif" font-size="40" font-weight="500" fill="#0F1E3D" text-anchor="middle">35</text>
+          <text x="60" y="74" font-family="Manrope, sans-serif" font-size="9" font-weight="700" letter-spacing="3" fill="#0F1E3D" text-anchor="middle">YEARS</text>
+          <text x="60" y="86" font-family="Manrope, sans-serif" font-size="7" font-weight="600" letter-spacing="2.2" fill="#0F3D6E" text-anchor="middle">IN BUSINESS</text>
+        </svg>
+      </span>
+    </div>
+    <nav class="nav-links">
+      <a href="#depreciation">Depreciation</a>
+      <a href="#cashflow">Cash Flow</a>
+      <a href="#financing">Financing</a>
+      <a href="#segments">Who We Serve</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://realdealaccounting.com/">Main Site</a>
+      <a class="nav-portal" href="https://clientportal.realdealaccounting.com/client-login" target="_blank" rel="noopener">Client Portal</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn" data-book>Free Review</button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="inner">
+      <a href="#leaks">Where money leaks</a>
+      <a href="#depreciation">Depreciation</a>
+      <a href="#cashflow">Reimbursement &amp; cash flow</a>
+      <a href="#financing">Acquisition financing</a>
+      <a href="#segments">Who we serve</a>
+      <a href="#services">What we do</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://realdealaccounting.com/">Main Site</a>
+      <a class="mobile-portal" href="https://clientportal.realdealaccounting.com/client-login" target="_blank" rel="noopener">Client Portal</a>
+      <button class="btn" data-book>Get a Cash Flow Review</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================== HERO ============================== -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="kicker">Medical supply &amp; DME practice</div>
+          <h1>The accountant for <em>medical supply</em> and DME companies</h1>
+          <p class="sub">Durable medical equipment is one of the hardest small businesses to keep books for: rental fleets that depreciate, Medicare that pays on its own schedule, and inventory that walks. We handle the accounting, the tax planning and the lender packages for DME, HME and medical supply distributors.</p>
+          <div class="meta">
+            <span class="m">35 years in business</span>
+            <span class="m">Fort Lauderdale &amp; South Florida</span>
+            <span class="m">DMEPOS, O&amp;P, respiratory, mobility</span>
+            <span class="m">Clients in multiple states</span>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-action">
+            <div class="ha-brand">
+              <img src="logo-mark-white.png" alt="Real Deal Accounting" />
+              <span>Medical Supply<br />&amp; DME Accounting</span>
+            </div>
+            <div class="ha-title">See where your margin is going</div>
+            <p class="ha-sub">We read your AR aging by payer, your rental fleet depreciation schedule and your last two returns &mdash; then tell you what the gaps are costing you.</p>
+            <div class="ha-cta">
+              <button class="btn btn-money btn-lg" data-book>Get a Reimbursement &amp; Cash Flow Review <span class="arw">&rarr;</span></button>
+              <button class="btn btn-ghost btn-lg" data-book>Free tax savings assessment</button>
+            </div>
+            <div class="ha-note">No charge. We reply within one business day.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SERVED STRIP ============================== -->
+  <section class="served">
+    <div class="wrap">
+      <div class="served-row">
+        <span>DMEPOS Suppliers</span><span class="dot"></span>
+        <span>Respiratory &amp; Oxygen</span><span class="dot"></span>
+        <span>Mobility &amp; Complex Rehab</span><span class="dot"></span>
+        <span>Orthotics &amp; Prosthetics</span><span class="dot"></span>
+        <span>Diabetic Supply</span><span class="dot"></span>
+        <span>Wholesalers &amp; Distributors</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== WHERE MONEY LEAKS ============================== -->
+  <section class="section anchor" id="leaks">
+    <div class="wrap">
+      <div class="shead center">
+        <div class="kicker center solo">Leaving money on the table</div>
+        <h2>Six places medical supply companies <em>lose money</em> on paper</h2>
+        <p class="lead">None of these are exotic. They are the ordinary consequences of running a DME company on books built for a retailer, and every one of them shows up on the tax return.</p>
+      </div>
+      <div class="grid-3">
+
+        <article class="ind-card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 4-6 5 4"/><path d="M3 21h18"/></svg></div>
+          <h3>Rental fleets expensed, not capitalized</h3>
+          <p>Concentrators, beds and wheelchairs bought as "supplies" and written off in one line. The fleet never lands on a depreciation schedule, so the elections that would have mattered are never made.</p>
+        </article>
+
+        <article class="ind-card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></svg></div>
+          <h3>Revenue booked at billed charges</h3>
+          <p>Billing out at $1,400 and collecting the allowed amount means the books carry income you will never see. Contractual adjustments and write-offs have to land as they happen, not in a December cleanup.</p>
+        </article>
+
+        <article class="ind-card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>AR that is not aged by payer</h3>
+          <p>Medicare, Medicaid and commercial payers pay on different clocks. One blended aging report hides which payer is sitting on your cash and which denials are quietly aging past appeal.</p>
+        </article>
+
+        <article class="ind-card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/></svg></div>
+          <h3>Inventory that never ties out</h3>
+          <p>Serialized units, consignment stock and shrinkage that nobody reconciles. If the count is wrong, cost of goods sold is wrong, gross margin is fiction and the tax return is built on it.</p>
+        </article>
+
+        <article class="ind-card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v5H4zM4 13h7v7H4zM15 13h5v7h-5z"/></svg></div>
+          <h3>Sales tax on exempt equipment</h3>
+          <p>Prescription medical equipment is treated differently state to state. Companies collect tax they did not owe, skip tax they did, or keep exemption certificates that would not survive a look.</p>
+        </article>
+
+        <article class="ind-card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7h10M5 12h14M7 17h10"/></svg></div>
+          <h3>Owner pay set by habit</h3>
+          <p>An S corp election never made, or made and then ignored, with owner compensation set at whatever it was five years ago. It is one of the largest and most recoverable numbers on the return.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== THESIS BAND ============================== -->
+  <section class="thesis">
+    <div class="wrap">
+      <div class="tk">The short version</div>
+      <h2>You do not have a bookkeeping problem. You have a <em>fixed-asset and reimbursement</em> problem that happens to show up on your tax return.</h2>
+      <p>Fix the fleet schedule, the payer aging and the inventory count, and the tax work mostly takes care of itself. Leave them, and no amount of year-end planning will find the money.</p>
+    </div>
+  </section>
+
+  <!-- ============================== DEPRECIATION ============================== -->
+  <section class="section anchor" id="depreciation">
+    <div class="wrap">
+      <div class="shead">
+        <div class="kicker">Capped rentals &amp; depreciation</div>
+        <h2>Capped rental revenue and rental equipment depreciation</h2>
+        <p class="lead">This is the part most accountants get wrong, because it only exists in your industry. A rented concentrator is simultaneously a revenue stream, a depreciating asset and a title that may transfer to the patient.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tstep reveal">
+          <div class="tn">01</div>
+          <div>
+            <h3>Every unit on its own schedule</h3>
+            <p>The fleet is listed asset by asset with in-service dates, class life and location, not as one lump "equipment" balance. That is the only way to know what a unit has left in it, what a retirement is worth, and which elections are still open.</p>
+          </div>
+        </div>
+        <div class="tstep reveal">
+          <div class="tn">02</div>
+          <div>
+            <h3>Capped rental and oxygen, handled correctly</h3>
+            <p>Medicare pays capped rental DME monthly up to the 13-month cap, after which title transfers to the beneficiary. Oxygen runs on a 36-month payment cap while you keep the equipment through its reasonable useful lifetime. Each path treats revenue, the asset and the eventual disposal differently, and the books should show which units are where in that cycle.</p>
+          </div>
+        </div>
+        <div class="tstep reveal">
+          <div class="tn">03</div>
+          <div>
+            <h3>Retirements actually recorded</h3>
+            <p>Units come back broken, get cannibalized for parts or never come back at all. Written off in the year it happens, that is a deduction. Left on the schedule, it is depreciation you are spreading over years on equipment sitting in a dumpster.</p>
+          </div>
+        </div>
+        <div class="tstep reveal">
+          <div class="tn">04</div>
+          <div>
+            <h3>Bonus depreciation and Section 179 on vans and fleet</h3>
+            <p>Delivery vans above the 6,000-pound threshold and most rental fleet equipment are five-year property. One hundred percent bonus depreciation is available again and permanent under the 2025 law, and Section 179 expensing now runs past $2.5 million. The traps are in the details: the noncorporate-lessor limits on Section 179, state conformity, and whether a given unit was placed in service before or after the acquisition-date rule.</p>
+          </div>
+        </div>
+        <div class="tstep reveal">
+          <div class="tn">05</div>
+          <div>
+            <h3>The warehouse, if you own it</h3>
+            <p>A cost segregation study breaks a building you own into five-, seven- and fifteen-year components instead of depreciating all of it over 39 years. Our sister firm, Edge Cost Segregation, does engineering-based studies, so this gets looked at properly rather than guessed at.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="fineprint">Depreciation elections interact with your entity type, your state, and whether an acquisition is structured as assets or stock. Nothing on this page is advice for your specific situation, and the numbers above are federal rules as of the 2025 law changes. The point of a review is to find out which of them apply to you.</p>
+    </div>
+  </section>
+
+  <!-- ============================== CASH FLOW / REIMBURSEMENT ============================== -->
+  <section class="section soft anchor" id="cashflow">
+    <div class="wrap">
+      <div class="shead">
+        <div class="kicker">Reimbursement &amp; cash flow</div>
+        <h2>Medicare reimbursement delays, and where your margin actually goes</h2>
+        <p class="lead">Profitable on paper and short on cash is the normal condition of a growing DME company. The fix is reporting that follows the money by payer and by product line, instead of one monthly P&amp;L that averages everything together.</p>
+      </div>
+      <div class="grid-2">
+
+        <div class="panel reveal">
+          <span class="pk">What we build</span>
+          <h3>Reporting that matches how you get paid</h3>
+          <p class="pintro">Pulled from your billing system and your bank, reconciled monthly.</p>
+          <ul class="chk">
+            <li><strong>AR aging by payer</strong> — Medicare, Medicaid, commercial and patient responsibility, each on its own clock, with denials flagged before the appeal window closes.</li>
+            <li><strong>Contractual adjustments and write-offs</strong> booked as they occur, so revenue is the allowed amount and not the billed charge.</li>
+            <li><strong>Gross margin by product line</strong> and, where your billing data supports it, HCPCS-level revenue tracking, so you can see which codes are carrying the company.</li>
+            <li><strong>Rental versus sale revenue</strong> split out, with the fleet's depreciation sitting against the rental income it produces.</li>
+            <li><strong>Days from service to cash</strong>, tracked as a number you can actually move.</li>
+          </ul>
+        </div>
+
+        <div class="panel reveal">
+          <span class="pk">Books that hold up</span>
+          <h3>Audit-ready, in the way your industry means it</h3>
+          <p class="pintro">When CMS, your accreditor or a lender asks, the answer should take an afternoon, not a quarter.</p>
+          <ul class="chk">
+            <li><strong>Documentation that ties out</strong> — remittance advice to deposit to general ledger, so a sampled claim can be walked end to end.</li>
+            <li><strong>Clean fixed-asset records</strong> for the fleet, which is what a surety bond renewal, an accreditation survey or a CMS-855S revalidation tends to touch.</li>
+            <li><strong>HIPAA-conscious bookkeeping</strong> — we work from financial and remittance data, and we do not need patient charts to close your month.</li>
+            <li><strong>Inventory reconciliation and shrinkage</strong> handled on a schedule, with a real cost of goods sold behind your margin.</li>
+            <li><strong>Sales tax exemption certificates</strong> organized by state and by item, not in a drawer.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== FINANCING ============================== -->
+  <section class="section anchor" id="financing">
+    <div class="wrap">
+      <div class="shead">
+        <div class="kicker">Acquisition &amp; equipment financing</div>
+        <h2>Bankers who already lend to this industry</h2>
+        <p class="lead">Buying another DME company, a competitor's patient base or a fleet is the fastest way to grow in this business, and the slowest conversation to have with a bank that has never underwritten insurance receivables. We know lenders who have, and we build the package they ask for.</p>
+      </div>
+      <div class="grid-2">
+
+        <div class="panel reveal">
+          <span class="pk">What the lender wants to see</span>
+          <h3>The package we put together</h3>
+          <ul class="chk">
+            <li>Three years of normalized financials, with owner add-backs documented rather than asserted.</li>
+            <li>A fleet and inventory schedule the bank can lend against, unit by unit.</li>
+            <li>AR aging by payer, with collection history, because that is the collateral they are actually underwriting.</li>
+            <li>Debt schedule, covenant math and a projection that has the acquisition inside it.</li>
+            <li>Purchase-price allocation modeled both ways, since an asset purchase and a stock purchase give you very different depreciation.</li>
+          </ul>
+        </div>
+
+        <div class="panel reveal">
+          <span class="pk">Introductions</span>
+          <h3>Who you end up talking to</h3>
+          <p class="pintro">Relationships built over 35 years of sitting on the business owner's side of the table.</p>
+          <ul class="chk">
+            <li><strong>SBA 7(a) lenders</strong> who have closed medical supply acquisitions and know how to document them.</li>
+            <li><strong>Equipment and fleet lines</strong> for rental stock and delivery vehicles.</li>
+            <li><strong>Receivables facilities</strong> that will advance against Medicare and commercial AR.</li>
+            <li><strong>Seller-note and earn-out structures</strong> when the bank will only go part of the way.</li>
+          </ul>
+          <p class="fineprint" style="margin-top:22px;">We are not a loan broker and we take no fee from any lender. We make the introduction, build the numbers and stay on the call.</p>
+        </div>
+
+      </div>
+
+      <!--
+        PROOF LINE — drop in one real client result here and this section converts much harder.
+        Seth: replace the bracketed text with a true number you are comfortable publishing,
+        then delete the comment markers around the block below.
+
+        <div class="free-note" style="margin-top:34px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12.5 9.5 18 20 6.5"/></svg>
+          [One client, one year: cut XX days off reimbursement-to-cash and financed a $X.XM acquisition.]
+        </div>
+      -->
+    </div>
+  </section>
+
+  <!-- ============================== SEGMENTS ============================== -->
+  <section class="section soft anchor" id="segments">
+    <div class="wrap">
+      <div class="shead center">
+        <div class="kicker center solo">Who we serve</div>
+        <h2>Six corners of the same industry, each with its <em>own numbers</em></h2>
+        <p class="lead">The accounting problem changes with what you sell and who pays for it.</p>
+      </div>
+      <div class="grid-3">
+
+        <article class="ind-card seg reveal">
+          <span class="tag">DMEPOS</span>
+          <h3>DMEPOS suppliers</h3>
+          <p>Mixed rental and sale revenue, competitive bidding pressure on allowables, and a fixed-asset ledger that has to survive revalidation and accreditation.</p>
+        </article>
+
+        <article class="ind-card seg reveal">
+          <span class="tag">Respiratory</span>
+          <h3>Respiratory &amp; oxygen suppliers</h3>
+          <p>Concentrators and CPAP on 36-month caps and reasonable-useful-lifetime obligations, service costs that erode a rental's margin, and route-based delivery expense nobody tracks.</p>
+        </article>
+
+        <article class="ind-card seg reveal">
+          <span class="tag">Mobility</span>
+          <h3>Mobility equipment dealers</h3>
+          <p>High-dollar complex rehab chairs, long documentation cycles before a dime arrives, and custom configurations that make standard-cost inventory meaningless.</p>
+        </article>
+
+        <article class="ind-card seg reveal">
+          <span class="tag">O&amp;P</span>
+          <h3>Orthotics &amp; prosthetics</h3>
+          <p>Fabrication labor and materials inside cost of goods sold, work in process at month end, and practitioner compensation that has to be modeled against collections.</p>
+        </article>
+
+        <article class="ind-card seg reveal">
+          <span class="tag">Diabetic supply</span>
+          <h3>Diabetic supply companies</h3>
+          <p>High-volume, low-margin recurring shipments where a few points of shrinkage or an unbilled resupply cycle is the whole year's profit.</p>
+        </article>
+
+        <article class="ind-card seg reveal">
+          <span class="tag">Distribution</span>
+          <h3>Wholesalers &amp; distributors</h3>
+          <p>Landed cost, vendor rebates and freight in cost of goods sold, plus multi-state sales tax nexus the moment you ship out of state or sell online.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SERVICES ============================== -->
+  <section class="section anchor" id="services">
+    <div class="wrap">
+      <div class="shead">
+        <div class="kicker">Engagements</div>
+        <h2>What we actually do for medical supply companies</h2>
+        <p class="lead">Take one piece or the whole thing. Most companies start with the review and then hand over the monthly work.</p>
+      </div>
+
+      <div class="srow reveal">
+        <div class="sidx">1</div>
+        <div class="sbody">
+          <h3>Monthly bookkeeping built for inventory and fleet</h3>
+          <p>Books closed on a schedule, with the reconciliations your industry actually needs: fleet, inventory, payer AR and remittance-to-deposit. You get statements you can hand a bank without apologizing for them.</p>
+          <div class="feats">
+            <span class="feat">Fixed-asset ledger</span>
+            <span class="feat">Inventory reconciliation</span>
+            <span class="feat">Payer AR aging</span>
+            <span class="feat">Monthly close</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="srow reveal">
+        <div class="sidx">2</div>
+        <div class="sbody">
+          <h3>Tax preparation and planning, entity and owner together</h3>
+          <p>Durable medical equipment tax preparation for the company and the returns of the people who own it, planned as one picture: depreciation elections, S corp status and reasonable compensation, retirement contributions, and the timing of a big fleet purchase.</p>
+          <div class="feats">
+            <span class="feat">1120-S / 1065 / 1120</span>
+            <span class="feat">Owner 1040s</span>
+            <span class="feat">Bonus &amp; Section 179 elections</span>
+            <span class="feat">Reasonable comp study</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="srow reveal">
+        <div class="sidx">3</div>
+        <div class="sbody">
+          <h3>Fractional CFO for medical supply companies</h3>
+          <p>A monthly seat at your table: margin by product line and payer, cash forecasting around reimbursement lag, pricing and route economics, hiring plans, and the model behind an acquisition before you sign anything.</p>
+          <div class="feats">
+            <span class="feat">13-week cash forecast</span>
+            <span class="feat">Margin by line</span>
+            <span class="feat">KPI reporting</span>
+            <span class="feat">Board / lender packages</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="srow reveal">
+        <div class="sidx">4</div>
+        <div class="sbody">
+          <h3>Sales tax, exemptions and multi-state registration</h3>
+          <p>Your catalog mapped item by item against the exemption rules in the states you sell into, exemption certificates collected and kept properly, nexus reviewed when you start shipping or selling online, and the filings handled.</p>
+          <div class="feats">
+            <span class="feat">Florida exemptions</span>
+            <span class="feat">Exemption certificates</span>
+            <span class="feat">Nexus review</span>
+            <span class="feat">Multi-state filings</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="srow reveal">
+        <div class="sidx">5</div>
+        <div class="sbody">
+          <h3>Payroll, rep commissions and 1099s</h3>
+          <p>Drivers, technicians, billers and commissioned sales reps on one payroll that handles multi-state withholding, with commission plans tied to collected revenue rather than billed charges.</p>
+          <div class="feats">
+            <span class="feat">Multi-state payroll</span>
+            <span class="feat">Commission plans</span>
+            <span class="feat">1099 filing</span>
+            <span class="feat">Worker classification</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="srow reveal">
+        <div class="sidx">6</div>
+        <div class="sbody">
+          <h3>Acquisitions, financing and exit</h3>
+          <p>Buy-side diligence on the target's books, purchase-price allocation modeled for the depreciation it buys you, the lender package, and the introduction to bankers who lend in this industry. Same work in reverse when you are the one selling.</p>
+          <div class="feats">
+            <span class="feat">Buy-side diligence</span>
+            <span class="feat">Lender package</span>
+            <span class="feat">Banker introductions</span>
+            <span class="feat">Exit readiness</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================== STAT BAND ============================== -->
+  <section class="stat-band">
+    <div class="wrap">
+      <div class="stat-row">
+        <div class="stat"><div class="v">35</div><div class="l">Years in business</div></div>
+        <div class="stat"><div class="v">$<span>0</span></div><div class="l">For the first review</div></div>
+        <div class="stat"><div class="v">1</div><div class="l">Business day to hear back</div></div>
+        <div class="stat"><div class="v">2</div><div class="l">Sister firms in-house</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== HOW IT WORKS ============================== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="shead center">
+        <div class="kicker center solo">How it starts</div>
+        <h2>A free medical supply <em>tax savings assessment</em></h2>
+        <p class="lead">Three steps, no commitment, and you keep whatever we find either way.</p>
+      </div>
+      <div class="previews">
+        <article class="pcard reveal">
+          <div class="pnum">01</div>
+          <h3>Send us three things</h3>
+          <p>Your last filed business return, your current depreciation schedule, and a recent AR aging. That is enough to see most of it.</p>
+        </article>
+        <article class="pcard reveal">
+          <div class="pnum">02</div>
+          <h3>We show you what is there</h3>
+          <p>A short written review: what the fleet schedule is missing, what the payer aging says about your cash, what the return left on the table, and whether amending prior years pays for itself.</p>
+        </article>
+        <article class="pcard reveal">
+          <div class="pnum">03</div>
+          <h3>You decide what happens next</h3>
+          <p>Hand the work to us, hand the plan to your current accountant, or do nothing. If financing is the goal, we start building the lender package instead.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== FAQ ============================== -->
+  <section class="section soft anchor" id="faq">
+    <div class="wrap">
+      <div class="shead">
+        <div class="kicker">Questions we get</div>
+        <h2>Medical supply accounting, answered plainly</h2>
+      </div>
+      <div class="faq">
+
+        <details>
+          <summary>How should a DME company account for capped rentals?</summary>
+          <div class="ans">
+            <p>While you own the unit, it belongs on your fixed-asset schedule and depreciates over its class life — typically five-year property — regardless of how the rental is being billed. The rental revenue is recognized monthly at the allowed amount, not the billed charge, with contractual adjustments taken as they happen.</p>
+            <p>What changes is the ending. For capped rental items, Medicare pays monthly up to the 13-month cap and then title transfers to the beneficiary, which is a disposal on your books: the remaining basis comes off. Oxygen is different again — payment caps at 36 months while you keep the equipment and the service obligation through its reasonable useful lifetime, so the asset keeps depreciating after the revenue stops. <strong>Your books should tell you which units are where in that cycle.</strong> Most DME books cannot answer that question, which is exactly why the margin on rentals looks better than it is.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Do I charge sales tax on prescription medical equipment in Florida?</summary>
+          <div class="ans">
+            <p>Florida exempts a defined list of medical products and prescribed devices — the exemption generally turns on the item and on a prescription being on file, not on your being a medical supplier. Hospital beds, wheelchairs, oxygen equipment and prosthetic devices sold on prescription are usually treated very differently from retail items you also stock.</p>
+            <p>Two things catch companies out. First, the documentation: the exemption is only as good as the prescription and exemption certificates you can produce later. Second, the state line: the moment you ship or sell online into other states, their rules and their nexus thresholds apply, and almost none of them match Florida's. We map your catalog item by item against the states you actually sell into.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Can I take bonus depreciation or Section 179 on rental equipment and delivery vans?</summary>
+          <div class="ans">
+            <p>Usually yes, and the 2025 law made it better: 100% bonus depreciation is back and permanent for qualifying property, and the Section 179 expensing limit now runs past $2.5 million. Delivery vans over the 6,000-pound gross weight threshold escape the passenger-auto caps, and most rental fleet equipment is five-year property.</p>
+            <p>The details decide it. Section 179 has limits that bite noncorporate lessors, states do not all conform to the federal rules, and property acquired before the 2025 acquisition-date rule can land on an older bonus percentage. Taking the deduction is easy; taking it in the year that is worth the most to you is the actual work.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Do you replace our billing company?</summary>
+          <div class="ans">
+            <p>No. We do not bill payers and we do not touch claims. We take the output of whatever billing system you use — remittance advice, posted payments, adjustments — and turn it into books and margin reporting that match reality. In practice we end up being the ones who notice when your billing company's numbers and your bank's numbers stop agreeing.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>We are mid-acquisition. Can you work on our timeline?</summary>
+          <div class="ans">
+            <p>Yes, and that is a common way clients start with us. We do buy-side diligence on the target's books, model the purchase-price allocation both ways so you know what depreciation each structure buys you, build the lender package, and make the introduction to bankers who have financed medical supply deals before. If the deal needs to close in weeks rather than months, say so on the first call and we will tell you honestly what is possible.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Do you only work with Florida medical supply companies?</summary>
+          <div class="ans">
+            <p>No. Our office is in Fort Lauderdale and a good share of our clients are in South Florida — Boca Raton, Fort Lauderdale, Miami — but we work with medical supply and DME companies in other states, and the multi-state sales tax and payroll work is part of the job either way.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CTA ============================== -->
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-inner reveal">
+        <h2>See where your margin is going</h2>
+        <p>Bring your last return, your depreciation schedule and an AR aging. We will show you what is in them, at no cost and with nothing owed afterward.</p>
+        <div class="cta-contact">
+          <a href="mailto:ClientServices@realdealaccounting.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>ClientServices@realdealaccounting.com</a>
+          <a href="tel:+15612704850"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L20 13l1 4v3a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>(561) 270-4850</a>
+        </div>
+        <button class="btn btn-light btn-lg" data-book>Get My Free Assessment <span class="arw">&rarr;</span></button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-sisters">
+      <div class="fs-head">
+        <span class="fs-label">Our Family of Firms</span>
+        <span class="fs-rule"></span>
+      </div>
+      <div class="fs-links">
+        <a href="https://edgecostseg.com/" target="_blank" rel="noopener"><span class="fs-plate"><img class="fs-logo" src="img/sister-edge.png" alt="Edge Cost Segregation" /></span>
+          <span class="fs-body">
+            <span class="fs-name">Edge Cost Segregation</span>
+            <span class="fs-desc">Engineering-based cost segregation studies that accelerate depreciation.</span>
+          </span>
+          <span class="fs-arw">↗</span>
+        </a>
+        <a href="https://resolvedirs.com/index.dc.html" target="_blank" rel="noopener"><span class="fs-plate"><img class="fs-logo" src="img/sister-resolved.png" alt="Resolve IRS" /></span>
+          <span class="fs-body">
+            <span class="fs-name">Resolve IRS</span>
+            <span class="fs-desc">Specialized IRS resolution and tax relief for individuals and businesses.</span>
+          </span>
+          <span class="fs-arw">↗</span>
+        </a>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="logo-mark-white.png" alt="Real Deal Accounting" />
+        <p class="foot-tag">35 years in business</p>
+      </div>
+      <div class="fcol">
+        <h4>Medical Supply</h4>
+        <a href="#leaks">Where money leaks</a>
+        <a href="#depreciation">Capped rentals &amp; depreciation</a>
+        <a href="#financing">Acquisition financing</a>
+        <a href="#segments">Who we serve</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="fcol">
+        <h4>Services</h4>
+        <a href="https://realdealaccounting.com/bookkeeping-services.html">Bookkeeping</a>
+        <a href="https://realdealaccounting.com/tax-services.html">Tax Preparation &amp; Planning</a>
+        <a href="https://realdealaccounting.com/payroll-services.html">Payroll</a>
+        <a href="https://realdealaccounting.com/cfo-advisory.html">Fractional CFO</a>
+        <a href="https://realdealaccounting.com/membership.html">Real Deal Monthly</a>
+      </div>
+      <div class="fcol">
+        <h4>Contact</h4>
+        <a href="mailto:ClientServices@realdealaccounting.com">ClientServices@realdealaccounting.com</a>
+        <a href="tel:+15612704850">(561) 270-4850</a>
+        <a href="https://maps.google.com/?q=6301+NW+5th+Way+Fort+Lauderdale+FL+33309" target="_blank" rel="noopener">6301 NW 5th Way, Fort Lauderdale, FL 33309</a>
+        <span class="foot-hours">Mon&ndash;Fri &middot; 9am&ndash;5pm</span>
+      </div>
+    </div>
+    <div class="foot-copy">
+      <span>© 2026 Real Deal Accounting. All rights reserved.</span>
+      <span>Real Solutions. Real Results. Real Deal.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================== BOOKING MODAL ============================== -->
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-x" id="modalClose" aria-label="Close" style="position:absolute;">✕</button>
+    <div class="modal-head" style="position:relative;">
+      <h3 id="modalTitle">Let&rsquo;s look at your numbers</h3>
+      <p>Tell us about the company and we&rsquo;ll come back within one business day.</p>
+    </div>
+    <form class="modal-body" id="bookForm" novalidate>
+      <div class="field"><label for="f-name">Full name <span class="req">*</span></label><input id="f-name" name="name" type="text" placeholder="Jane Smith" autocomplete="name" /><div class="err">Please enter your name.</div></div>
+      <div class="frow2">
+        <div class="field"><label for="f-email">Email <span class="req">*</span></label><input id="f-email" name="email" type="email" placeholder="jane@yourdme.com" autocomplete="email" /><div class="err">Please enter a valid email.</div></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" placeholder="(561) 555-0123" autocomplete="tel" /><div class="err">&nbsp;</div></div>
+      </div>
+      <label class="svc-label">What should we look at first?</label>
+      <div class="svc-chips">
+        <label class="chip"><input type="checkbox" name="services" value="Depreciation & fixed assets" /><span>Depreciation &amp; fleet</span></label>
+        <label class="chip"><input type="checkbox" name="services" value="Reimbursement & cash flow" /><span>Reimbursement &amp; cash flow</span></label>
+        <label class="chip"><input type="checkbox" name="services" value="Monthly bookkeeping" /><span>Monthly bookkeeping</span></label>
+        <label class="chip"><input type="checkbox" name="services" value="Tax planning & returns" /><span>Tax planning &amp; returns</span></label>
+        <label class="chip"><input type="checkbox" name="services" value="Sales tax & exemptions" /><span>Sales tax &amp; exemptions</span></label>
+        <label class="chip"><input type="checkbox" name="services" value="Acquisition financing" /><span>Acquisition financing</span></label>
+        <label class="chip"><input type="checkbox" name="services" value="Fractional CFO" /><span>Fractional CFO</span></label>
+        <label class="chip"><input type="checkbox" name="services" value="Something else" /><span>Something else</span></label>
+      </div>
+      <input type="hidden" name="_source" value="medicalsupplies.realdealaccounting.com" />
+      <div class="field" style="margin-bottom:20px;"><label for="f-message">Anything we should know?</label><textarea id="f-message" name="message" rows="4" placeholder="What you sell, roughly what you bill a year, who handles the books now, and what prompted you to look."></textarea><div class="err">Please tell us a little about what you need.</div></div>
+      <button class="btn" type="submit">Send message <span class="arw">→</span></button>
+      <p class="modal-note">We’ll get back to you within one business day.</p>
+    </form>
+    <div class="modal-success" id="modalSuccess">
+      <div class="success-mark"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></div>
+      <h3>You're all set!</h3>
+      <p>Thanks, <span class="who" id="successName">there</span>. We've received your message and will reach out to <span class="who" id="successEmail">your inbox</span> within one business day.</p>
+      <button class="btn" id="successDone" style="margin-top:26px;">Done</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AccountingService",
+  "name": "Real Deal Accounting — Medical Supply & DME Practice",
+  "url": "https://medicalsupplies.realdealaccounting.com/",
+  "parentOrganization": { "@type": "Organization", "name": "Real Deal Accounting", "url": "https://realdealaccounting.com/" },
+  "description": "Accounting, tax and fractional CFO services for medical supply, DME, HME and DMEPOS companies, including rental equipment depreciation, payer AR reporting, inventory and cost of goods sold, sales tax exemptions and acquisition financing support.",
+  "telephone": "+1-561-270-4850",
+  "email": "ClientServices@realdealaccounting.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6301 NW 5th Way",
+    "addressLocality": "Fort Lauderdale",
+    "addressRegion": "FL",
+    "postalCode": "33309",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    { "@type": "State", "name": "Florida" },
+    { "@type": "City", "name": "Fort Lauderdale" },
+    { "@type": "City", "name": "Boca Raton" },
+    { "@type": "City", "name": "Miami" },
+    { "@type": "Country", "name": "United States" }
+  ],
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "09:00",
+    "closes": "17:00"
+  },
+  "knowsAbout": [
+    "Durable medical equipment accounting",
+    "DMEPOS supplier bookkeeping",
+    "Capped rental revenue recognition",
+    "Rental equipment depreciation",
+    "Bonus depreciation and Section 179",
+    "Medicare and Medicaid accounts receivable aging",
+    "Florida sales tax exemptions for medical equipment",
+    "Multi-state sales tax nexus",
+    "Medical supply acquisition financing"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How should a DME company account for capped rentals?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "While you own the unit it stays on your fixed-asset schedule and depreciates over its class life, typically five-year property, no matter how the rental is billed. Rental revenue is recognized monthly at the allowed amount rather than the billed charge, with contractual adjustments taken as they occur. For capped rental items Medicare pays monthly up to the 13-month cap and title then transfers to the beneficiary, which is a disposal that removes the remaining basis from your books. Oxygen works differently: payment caps at 36 months while you keep the equipment and the service obligation through its reasonable useful lifetime, so the asset continues depreciating after the revenue stops."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I charge sales tax on prescription medical equipment in Florida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Florida exempts a defined list of medical products and prescribed devices, and the exemption generally turns on the item and on a prescription being on file rather than on your status as a medical supplier. Hospital beds, wheelchairs, oxygen equipment and prescribed prosthetic devices are treated differently from retail items you also stock. The exemption is only as strong as the prescription records and exemption certificates you can produce later, and once you ship or sell online into other states their own rules and nexus thresholds apply."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a medical supply company take bonus depreciation or Section 179 on rental equipment and delivery vans?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually yes. Under the 2025 law 100% bonus depreciation is available again and permanent for qualifying property, and the Section 179 expensing limit now runs past $2.5 million. Delivery vans above the 6,000-pound gross weight threshold avoid the passenger-auto limits and most rental fleet equipment is five-year property. The details decide the outcome: Section 179 limits that apply to noncorporate lessors, state conformity differences, and whether a unit was placed in service before or after the 2025 acquisition-date rule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Real Deal Accounting replace our medical billing company?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We do not bill payers or touch claims. We take the output of your billing system, including remittance advice, posted payments and adjustments, and turn it into books and margin reporting that match reality."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you help finance a medical supply or DME acquisition?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We perform buy-side diligence on the target's books, model the purchase-price allocation so you can see the depreciation each deal structure produces, build the lender package of normalized financials, fleet and inventory schedules and payer AR aging, and introduce you to bankers who have financed medical supply acquisitions. We are not a loan broker and take no fee from lenders."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you only work with Florida medical supply companies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Our office is in Fort Lauderdale and many clients are in South Florida, including Boca Raton, Fort Lauderdale and Miami, but we work with medical supply and DME companies in other states and handle the multi-state sales tax and payroll work that comes with it."
+      }
+    }
+  ]
+}
+</script>
+
+<script src="assets/rda.js"></script>
+</body>
+</html>
