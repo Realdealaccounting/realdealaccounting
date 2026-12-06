@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/wa/fs",
+      "destination": "https://wa.me/15613258750?text=Hi%2C%20I%20saw%20your%20ad%20on%20Florida%20Scoop.%20I%27d%20like%20a%20complimentary%20session%20to%20get%20my%20books%20in%20order",
+      "permanent": false
+    },
+    {
+      "source": "/wa/fr",
+      "destination": "https://wa.me/15613258750?text=Hi%2C%20I%20saw%20your%20ad%20%28FR%29.%20I%27d%20like%20a%20complimentary%20session%20to%20get%20my%20books%20in%20order",
+      "permanent": false
+    }
+  ]
+}
