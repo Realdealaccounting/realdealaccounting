@@ -1,6 +1,16 @@
 {
   "rewrites": [
-    { "source": "/wa/fs", "destination": "/wa-fs.html" },
-    { "source": "/wa/fr", "destination": "/wa-fr.html" }
+    {
+      "source": "/wa/fs",
+      "destination": "/wa-fs.html"
+    },
+    {
+      "source": "/wa/fr",
+      "destination": "/wa-fr.html"
+    },
+    {
+      "source": "/wa/gen",
+      "destination": "/wa-gen.html"
+    }
   ]
 }
