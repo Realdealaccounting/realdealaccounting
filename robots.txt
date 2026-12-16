@@ -1,4 +1,16 @@
 User-agent: *
 Allow: /
 
+# OpenAI: lets the site appear in ChatGPT search answers
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI: fetches pages when a ChatGPT user asks about them
+User-agent: ChatGPT-User
+Allow: /
+
+# Bing (ChatGPT search leans on Bing's index)
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://realdealaccounting.com/sitemap.xml
