@@ -31,50 +31,112 @@
 </template>
 <script type="application/ld+json">
 {
-    "@context":  "https://schema.org",
-    "@graph":  [
-                   {
-                       "@type":  "AccountingService",
-                       "@id":  "https://realdealaccounting.com/#business",
-                       "name":  "Real Deal Accounting",
-                       "url":  "https://realdealaccounting.com/",
-                       "logo":  "https://realdealaccounting.com/logo-lockup-navy.png",
-                       "image":  "https://realdealaccounting.com/philosophy-photo.jpg",
-                       "telephone":  "+1-561-270-4850",
-                       "email":  "ClientServices@realdealaccounting.com",
-                       "address":  {
-                                       "@type":  "PostalAddress",
-                                       "streetAddress":  "6301 NW 5th Way",
-                                       "addressLocality":  "Fort Lauderdale",
-                                       "addressRegion":  "FL",
-                                       "postalCode":  "33309",
-                                       "addressCountry":  "US"
-                                   },
-                       "openingHoursSpecification":  [
-                                                         {
-                                                             "@type":  "OpeningHoursSpecification",
-                                                             "dayOfWeek":  [
-                                                                               "Monday",
-                                                                               "Tuesday",
-                                                                               "Wednesday",
-                                                                               "Thursday",
-                                                                               "Friday"
-                                                                           ],
-                                                             "opens":  "09:00",
-                                                             "closes":  "17:00"
-                                                         }
-                                                     ]
-                   },
-                   {
-                       "@type":  "WebSite",
-                       "@id":  "https://realdealaccounting.com/#website",
-                       "url":  "https://realdealaccounting.com/",
-                       "name":  "Real Deal Accounting",
-                       "publisher":  {
-                                         "@id":  "https://realdealaccounting.com/#business"
-                                     }
-                   }
-               ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AccountingService",
+      "@id": "https://realdealaccounting.com/#business",
+      "name": "Real Deal Accounting",
+      "url": "https://realdealaccounting.com/",
+      "logo": "https://realdealaccounting.com/logo-lockup-navy.png",
+      "image": "https://realdealaccounting.com/philosophy-photo.jpg",
+      "telephone": "+1-561-270-4850",
+      "email": "ClientServices@realdealaccounting.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "6301 NW 5th Way",
+        "addressLocality": "Fort Lauderdale",
+        "addressRegion": "FL",
+        "postalCode": "33309",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      ],
+      "description": "Real Deal Accounting is a Fort Lauderdale accounting, tax and CFO advisory firm for small business owners, serving clients across South Florida and nationwide. Services include bookkeeping, tax preparation and planning, payroll, fractional CFO advisory and IRS notice support.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Lauderdale"
+        },
+        {
+          "@type": "City",
+          "name": "Boca Raton"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Broward County, FL"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Palm Beach County, FL"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "knowsAbout": [
+        "Bookkeeping",
+        "Tax preparation",
+        "Tax planning",
+        "Payroll",
+        "Fractional CFO advisory",
+        "IRS notice response",
+        "Real estate investor tax",
+        "Accounting for nonprofits and Chabad organizations",
+        "S corporations and partnerships"
+      ],
+      "employee": [
+        {
+          "@id": "https://realdealaccounting.com/team.html#shaul-wasserman"
+        },
+        {
+          "@id": "https://realdealaccounting.com/team.html#mendel-bergovoy"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://realdealaccounting.com/#website",
+      "url": "https://realdealaccounting.com/",
+      "name": "Real Deal Accounting",
+      "publisher": {
+        "@id": "https://realdealaccounting.com/#business"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://realdealaccounting.com/team.html#shaul-wasserman",
+      "name": "Shaul Wasserman",
+      "jobTitle": "Managing Partner",
+      "worksFor": {
+        "@id": "https://realdealaccounting.com/#business"
+      },
+      "url": "https://realdealaccounting.com/team.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://realdealaccounting.com/team.html#mendel-bergovoy",
+      "name": "Mendel Bergovoy",
+      "jobTitle": "Managing Partner",
+      "worksFor": {
+        "@id": "https://realdealaccounting.com/#business"
+      },
+      "url": "https://realdealaccounting.com/team.html"
+    }
+  ]
 }
 </script>
 </head>
